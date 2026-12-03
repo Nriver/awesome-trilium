@@ -322,6 +322,8 @@ Remember, scripts are executable codes. Handle with caution!
 * [trilium-next-image-lightbox](https://github.com/npgwgmggta/trilium-next-image-lightbox) ![trilium-next-image-lightbox](https://img.shields.io/github/last-commit/npgwgmggta/trilium-next-image-lightbox)
   A powerful image lightbox viewer for Trilium Next. Double-click an image in a note to open a full-screen viewer with zoom, drag, navigation within the current note, copy/export, image info, and more.
 * [Weekly planner](https://github.com/ecodiv/Trilium_weekly_planner) ![Weekly planner](https://img.shields.io/github/last-commit/ecodiv/Trilium_weekly_planner) A weekly planner for Trilium that turns inline task lines into an actionable board while keeping each task linked to its original note context.
+* [Trilium Task Planner](https://github.com/betrion/trilium-task-planner) ![Trilium Task Planner](https://img.shields.io/github/last-commit/betrion/trilium-task-planner)
+  Fork of the Weekly planner above where the task lines are the only source of truth: dragging a card rewrites its @date, !priority and [progress%] in the note. Adds an in-note highlighter (click a task word to change its kind, click a date to reschedule), a phone layout and an importable release zip. Largely AI-written.
 
 ---
 
