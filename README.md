@@ -226,6 +226,8 @@ file of a widget is usually labeled with `#widget`.
   An immersive knowledge internalization tool designed for Trilium Notes. It transforms dry note text into visual "knowledge cards" and "flashcards," and integrates AI-powered extraction features to help you quickly organize key insights and perform spaced repetition reviews.
 * [Magic Toolbox](https://github.com/Userwei0418/trilium-Magic-Toolbox) ![Magic Toolbox](https://img.shields.io/github/last-commit/Userwei0418/trilium-Magic-Toolbox)
   Turn your Trilium into a lightweight OS, make scripts working like `mini apps`.
+* [Note list pane](https://github.com/craftedpxl/trilium-note-list-pane) ![Note list pane](https://img.shields.io/github/last-commit/craftedpxl/trilium-note-list-pane)
+  A pane between the tree and the note that lists the current folder's notes with previews, dates and pictures. Adds search, pinned notes, browsing by label, and labelling or moving several notes at once.
 * [openfilepath](https://gist.github.com/laundmo/de1f386fac9f9e797fd77022d63967c9) ![openfilepath](https://img.shields.io/github/gist/last-commit/de1f386fac9f9e797fd77022d63967c9)
   Opens italicised file path upon double click
 * [Privacy Mode](https://github.com/Nriver/privacy-mode) ![Privacy Mode](https://img.shields.io/github/last-commit/Nriver/privacy-mode)
